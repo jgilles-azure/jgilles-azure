@@ -60,13 +60,4 @@ I'm working toward a **cloud engineering** role. This GitHub is where I publish 
 
 ---
 
-### 📈 GitHub stats
-
-<p align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=jgilles-azure&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jgilles-azure&layout=compact&theme=github_dark&hide_border=true" alt="Top languages">
-</p>
-
----
-
 <p align="center"><i>Always learning, always documenting. ☁️</i></p>
