@@ -15,7 +15,7 @@ I'm a Systems Engineer at a managed service provider, supporting businesses and 
 
 I'm working toward a **cloud engineering** role. This GitHub is where I publish the tools, labs, and automation I build along the way.
 
-- 🔭 **Currently building:** an Azure NSG rule simulator and more AZ-104/AZ-700 networking labs
+- 🔭 **Currently building:** more AZ-104/AZ-700 networking tools and labs
 - 📚 **Currently studying:** Microsoft Certified: Azure Administrator Associate (AZ-104)
 - 🌱 **Next up:** Infrastructure as Code with Bicep and Terraform, plus Azure networking labs
 - 🧰 **How I work:** evidence first, verify before changing anything, and document it so the next engineer doesn't have to guess
@@ -55,7 +55,7 @@ I'm working toward a **cloud engineering** role. This GitHub is where I publish 
 |---|---|---|
 | ✅ [**azure-labs**](https://github.com/jgilles-azure/azure-labs) | Hands-on AZ-104 labs deployed as code with Bicep, each with a diagram, a deploy/verify/cleanup script and exam notes. Lab 01: hub-spoke VNet peering with NSG traffic control. | Azure, Bicep, PowerShell |
 | ✅ [**powershell-toolkit**](https://github.com/jgilles-azure/powershell-toolkit) [![lint](https://github.com/jgilles-azure/powershell-toolkit/actions/workflows/lint.yml/badge.svg)](https://github.com/jgilles-azure/powershell-toolkit/actions/workflows/lint.yml) | Five read-only troubleshooting scripts: network path testing, Windows health reports, stale AD accounts, mailbox forwarding (BEC) audit, M365 license review. Linted in CI on every push. | PowerShell, Graph, EXO, GitHub Actions |
-| 🔜 **nsg-rule-simulator** | Browser tool that runs a test packet through Azure NSG rules, showing which rule allows or denies it and why. Offline IP flow verify. | JavaScript, Azure networking |
+| ✅ [**nsg-rule-simulator**](https://github.com/jgilles-azure/nsg-rule-simulator) · [**▶ live demo**](https://jgilles-azure.github.io/nsg-rule-simulator/) | Browser tool that runs a test packet through Azure NSG rules, showing which rule allows or denies it and why. Offline IP flow verify, with import from `az` / Az PowerShell. | JavaScript, Azure networking, GitHub Pages |
 | 🔜 **m365-tenant-switcher** | PowerShell 7 console to connect to a tenant's Graph / Exchange Online / Azure with MFA, verify the tenant, then drop to a normal shell. No stored credentials. | PowerShell 7, Microsoft Graph |
 
 ---
