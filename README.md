@@ -53,6 +53,7 @@ I'm working toward a **cloud engineering** role. This GitHub is where I publish 
 
 | Project | Description | Tech |
 |---|---|---|
+| ✅ [**ghostscout**](https://github.com/jgilles-azure/ghostscout) | Windows app for onsite network discovery. Listens before it scans, finds the switch port you are on, and builds a report grouped by VLAN and device type. 60+ self-test checks before every install. | PowerShell 7, WPF, LLDP/CDP, VLANs |
 | ✅ [**azure-labs**](https://github.com/jgilles-azure/azure-labs) | Hands-on AZ-104 labs deployed as code with Bicep, each with a diagram, a deploy/verify/cleanup script and exam notes. Lab 01: hub-spoke VNet peering with NSG traffic control. | Azure, Bicep, PowerShell |
 | ✅ [**powershell-toolkit**](https://github.com/jgilles-azure/powershell-toolkit) [![lint](https://github.com/jgilles-azure/powershell-toolkit/actions/workflows/lint.yml/badge.svg)](https://github.com/jgilles-azure/powershell-toolkit/actions/workflows/lint.yml) | Five read-only troubleshooting scripts: network path testing, Windows health reports, stale AD accounts, mailbox forwarding (BEC) audit, M365 license review. Linted in CI on every push. | PowerShell, Graph, EXO, GitHub Actions |
 | ✅ [**nsg-rule-simulator**](https://github.com/jgilles-azure/nsg-rule-simulator) · [**▶ live demo**](https://jgilles-azure.github.io/nsg-rule-simulator/) | Browser tool that runs a test packet through Azure NSG rules, showing which rule allows or denies it and why. Offline IP flow verify, with import from `az` / Az PowerShell. | JavaScript, Azure networking, GitHub Pages |
