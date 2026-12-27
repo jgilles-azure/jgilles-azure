@@ -62,3 +62,4 @@ I'm working toward a **cloud engineering** role. This GitHub is where I publish 
 ---
 
 <p align="center"><i>Always learning, always documenting. ☁️</i></p>
+<p align="center">© 2026 Jeff Jean Gilles · Each project carries its own license.</p>
